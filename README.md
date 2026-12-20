@@ -265,6 +265,8 @@ Jobs: `scan_ruby` (brakeman), `lint` (rubocop), `test` (RSpec + PostgreSQL servi
 - [DECISIONES.md](DECISIONES.md) — Trade-offs y decisiones técnicas
 - [PRODUCTO.md](PRODUCTO.md) — Decisiones de producto frente a los 5 pains
 - [AGENTS.md](AGENTS.md) — Convenciones operativas
+- 🏗️ [Arquitectura](https://gitdiagram.com/matialevme/bibliotk-reviews) — Diagrama generado desde el código
+- 🔎 [Índice de código](https://gitingest.com/matialevme/bibliotk-reviews) — Volcado navegable del repositorio
 
 ## 📄 Licencia
 
